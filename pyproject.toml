@@ -1,0 +1,16 @@
+[project]
+name = "applicationtracker"
+version = "0.1.0"
+description = "A local job application tracker with Streamlit, SQLite and optional AI autofill"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "httpx>=0.29.0",
+    "streamlit>=1.68.0",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.7",
+]
